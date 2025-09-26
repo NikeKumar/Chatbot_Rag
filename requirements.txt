@@ -1,0 +1,9 @@
+streamlit
+sentence-transformers
+PyPDF2
+python-docx
+numpy
+faiss-cpu   # optional — may fail on some restricted systems; if it fails, remove and fallback to numpy
+transformers
+torch       # for transformers (CPU). If your laptop can't install torch, remove transformer backend and rely on Ollama if available.
+ollama-python-client   # optional, only if you plan to use Ollama (pip name may vary; check installation steps below)
